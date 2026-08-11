@@ -107,7 +107,6 @@ const profile = {
       bullets: [
         "Thesis: Design and Construction of Fuel Injection and Ignition System for Single Cylinder Internal Combustion Engine",
         "Supervisor: Dr. Amir Mousavi Nia",
-        "Award: Distinguished student commendation letter from the president of KNTU",
       ],
     },
   ],
@@ -323,7 +322,8 @@ const profile = {
   ],
   awards: [
     "Awarded NSERC From Data To Decision (FD2D) Scholarship providing two years of full funding at CAD $30,000/year (Fall 2025 – Spring 2027).",
-    "Ranked 4th among graduating Electrical Engineering-Electronics students and selected as an Exceptionally Talented Student in the undergraduate program (2018).",
+    "Ranked 4th among graduating Electrical Engineering–Electronics students at K. N. Toosi University of Technology and selected as an Exceptionally Talented Student (2018).",
+    "Received a Distinguished Student Commendation from the President of K. N. Toosi University of Technology for academic achievement.",
     "Qualified for admission to the master's program in Digital Electronic Systems at IUST without participating in the Iranian Universities Entrance Exam, owing to high undergraduate GPA.",
     "Awarded national graduate and undergraduate full scholarships.",
   ],
