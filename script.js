@@ -144,8 +144,9 @@ const profile = {
       "subtitle": "Ongoing Research",
       "date": "Nov. 2025 – Present",
       "bullets": [
-        "Curated 1,868 CT enterography studies into patient-disjoint training, development, and test sets, and used image similarity to screen for near-duplicate scans that could leak data between sets.",
-        "Now developing a multi-model fusion framework that reconciles differing anatomical label definitions across pretrained segmentation models, with experiments on hierarchical fusion and uncertainty-aware pseudo-labeling for segmentation with limited annotated data."
+        "Prepared and quality-checked public CT datasets for training and evaluation.",
+        "Developing a multi-model fusion framework that reconciles differing anatomical label definitions across pretrained segmentation models.",
+        "Designing FuseNet, a module that combines the models' outputs into consensus masks that maximize overlap with ground-truth annotations, and comparing it with established consensus methods such as STAPLE and MACCHIatO."
       ]
     },
     {
@@ -153,7 +154,7 @@ const profile = {
       "subtitle": "PhD Research",
       "date": "Sep. 2024 – Nov. 2025",
       "bullets": [
-        "Tested whether pseudo-labels fused from five pretrained segmentation models (TotalSegmentator, Vista3D, SuPreM nnU-Net, SuPreM Swin-UNETR, SegVol) can stand in for manual annotations, as a step toward labeling a large unlabeled CT enterography dataset: trained nnU-Net on the public RAOS CT dataset with 10%, 50%, and 100% of the manual labels, with and without pseudo-labels for the rest, and compared results with paired statistical tests.",
+        "Tested whether pseudo-labels fused from five pretrained segmentation models (TotalSegmentator, Vista3D, SuPreM nnU-Net, SuPreM Swin-UNETR, SegVol) can stand in for manual annotations, as a step toward labeling 1,868 curated, unlabeled CT enterography studies: trained nnU-Net on the public RAOS dataset with 10%, 50%, and 100% of the manual labels, with and without pseudo-labels for the rest, and compared results with paired statistical tests.",
         "Found that adding pseudo-labels yielded little improvement when the colon, small bowel, and duodenum were treated as one intestinal-tract class; merging the three organs, which removes organ-specific detail, is a possible explanation.",
         "Measured how often the manual labels and the pseudo-labels pushed the model in opposite directions (59% of updates, rising to 86% as manual labels decreased) and tested a gradient-correction method (PCGrad); the results pointed to under-confident pseudo-labels, rather than these conflicts, as the main limitation, which motivated FuseNet v2."
       ]
