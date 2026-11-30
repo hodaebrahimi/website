@@ -140,24 +140,22 @@ const profile = {
   ],
   "research": [
     {
-      "title": "Bowel Segmentation and Report-Guided Localization on CT",
-      "subtitle": "PhD Research",
-      "date": "Sep. 2024 – Present",
+      "title": "Label-Efficient Abdominal CT Segmentation — FuseNet v2",
+      "subtitle": "Ongoing Research",
+      "date": "Nov. 2025 – Present",
       "bullets": [
-        "Curated 1,868 CT enterography studies for bowel segmentation research and created patient-disjoint training, development, and test sets.",
-        "Used image similarity to screen for near-duplicate scans and reduce the risk of data leakage during model evaluation.",
-        "Used Merlin to extract image features from 1,680 training and development studies, comparing full scans with views that crop to, isolate, or remove the bowel.",
-        "Exploring whether location cues in radiology reports can help identify the specific bowel region described in each finding. The next step is to audit locally de-identified reports for usable spatial cues before evaluating 3D localization."
+        "Curated 1,868 CT enterography studies into patient-disjoint training, development, and test sets, and used image similarity to screen for near-duplicate scans that could leak data between sets.",
+        "Now developing a multi-model fusion framework that reconciles differing anatomical label definitions across pretrained segmentation models, with experiments on hierarchical fusion and uncertainty-aware pseudo-labeling for segmentation with limited annotated data."
       ]
     },
     {
       "title": "Semi-Supervised Segmentation of the Intestinal Tract on CT",
       "subtitle": "PhD Research",
-      "date": "Sep. 2024 – Present",
+      "date": "Sep. 2024 – Nov. 2025",
       "bullets": [
-        "Tested whether pseudo-labels from pretrained segmentation models can make up for missing manual annotations: trained nnU-Net on the public RAOS CT dataset with 10%, 50%, and 100% of the manual labels, with and without pseudo-labels for the remaining scans, and compared results with paired statistical tests.",
-        "Found two implementation differences that made the custom training code about 1 Dice point worse than standard nnU-Net, and fixed them so that the comparison measured the effect of the pseudo-labels rather than code differences.",
-        "Measured how often the manual labels and the pseudo-labels pushed the model in opposite directions (59% of updates, rising to 86% as manual labels decreased) and tested a gradient-correction method (PCGrad); the results pointed to under-confident pseudo-labels as the main limitation, which motivated the FuseNet v2 project."
+        "Tested whether pseudo-labels fused from five pretrained segmentation models (TotalSegmentator, Vista3D, SuPreM nnU-Net, SuPreM Swin-UNETR, SegVol) can stand in for manual annotations, as a step toward labeling a large unlabeled CT enterography dataset: trained nnU-Net on the public RAOS CT dataset with 10%, 50%, and 100% of the manual labels, with and without pseudo-labels for the rest, and compared results with paired statistical tests.",
+        "Found that adding pseudo-labels yielded little improvement when the colon, small bowel, and duodenum were treated as one intestinal-tract class; merging the three organs, which removes organ-specific detail, is a possible explanation.",
+        "Measured how often the manual labels and the pseudo-labels pushed the model in opposite directions (59% of updates, rising to 86% as manual labels decreased) and tested a gradient-correction method (PCGrad); the results pointed to under-confident pseudo-labels, rather than these conflicts, as the main limitation, which motivated FuseNet v2."
       ]
     },
     {
@@ -169,16 +167,6 @@ const profile = {
         "Built a web interface that drove 3D Slicer's Python API to run Segment Editor operations — morphological expand/shrink, thresholding, and related edits — so reviewers could apply them in-browser instead of through the manual desktop tool.",
         "Built a metadata-curation pipeline (NIfTI headers and study-level JSON) to organize a CT enterography archive of 1,000+ studies, replacing a manual curation step.",
         "Skills: AWS (AppStream, S3), 3D Slicer, Python API, NIfTI/DICOM, Python, cross-functional collaboration."
-      ]
-    },
-    {
-      "title": "Foundation-Model Ensemble for Medical Image Pseudo-Labels",
-      "subtitle": "PhD Research",
-      "date": "2024 – Present",
-      "bullets": [
-        "Ran inference with five pretrained segmentation models—TotalSegmentator, Vista3D, SuPreM nnU-Net, SuPreM Swin-UNETR, and SegVol—on 2,000 CT enterography scans; fused their outputs with MACCHIatO soft-label consensus.",
-        "Implemented a Bernoulli-variance uncertainty score to rank cases for prioritized clinician review.",
-        "Tools: PyTorch, ensemble inference, uncertainty quantification, medical imaging."
       ]
     },
     {
@@ -401,7 +389,7 @@ const profile = {
     }
   ],
   "additional": [
-    "Work Authorization: Eligible to work in Canada (full-time, no restrictions) until May 30, 2027."
+    "Work Authorization: Eligible to work in Canada full-time until May 30, 2027; after that, up to 20 hours per week as a student."
   ],
   "researchInterests": [
     "Medical Image Analysis",

@@ -10,3 +10,6 @@ run.txt
 .cv-build-*/
 build_cvs.py
 *.jpeg
+
+# Public CV for the website "Download CV" link (phone number removed)
+!Hoda_Ebrahimi_CV.pdf
