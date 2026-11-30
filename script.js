@@ -1,16 +1,23 @@
 const profile = {
-  name: "Hoda Ebrahimi",
-  role: "Ph.D. Student in Computing Science",
-  about:
-    "PhD student in Computing Science at the University of Alberta (4.0 GPA), working on applied machine learning for healthcare. Day-to-day work involves Python, PyTorch, training and evaluating deep learning models on large real-world datasets, building data preprocessing pipelines, and collaborating with clinical stakeholders. Funded by the NSERC From Data To Decision (FD2D) scholarship.",
-  skillCategories: [
+  "name": "Hoda Ebrahimi",
+  "role": "Applied Machine Learning & Computer Vision",
+  "about": "I am a PhD student in Computing Science at the University of Alberta, building machine learning pipelines and tools for medical imaging. My work spans data preparation, model training and evaluation, ensemble inference, and cloud-based annotation workflows. I use Python and PyTorch to investigate label-efficient segmentation, and AWS to make imaging tools accessible to clinical collaborators. My earlier work covers visual recognition, image retrieval, video tracking, and embedded systems.",
+  "skillCategories": [
     {
-      name: "Programming",
-      items: ["Python (primary)", "MATLAB", "C", "VHDL", "Assembly", "Java*", "some Bash"],
+      "name": "Programming",
+      "items": [
+        "Python (primary)",
+        "MATLAB",
+        "C",
+        "VHDL",
+        "Assembly",
+        "Java (elementary)",
+        "Bash (basic)"
+      ]
     },
     {
-      name: "ML & Data",
-      items: [
+      "name": "ML & Data",
+      "items": [
         "PyTorch",
         "scikit-learn",
         "NumPy",
@@ -18,12 +25,22 @@ const profile = {
         "SciPy",
         "OpenCV",
         "Matplotlib",
-        "Jupyter",
-      ],
+        "Jupyter"
+      ]
     },
     {
-      name: "Methods",
-      items: [
+      "name": "Retrieval & applications",
+      "items": [
+        "CLIP",
+        "FAISS",
+        "Gradio",
+        "YOLOv8",
+        "ByteTrack"
+      ]
+    },
+    {
+      "name": "Methods",
+      "items": [
         "Deep learning (CNNs, Transformers, U-Net variants)",
         "Ensemble methods",
         "Transfer learning",
@@ -31,340 +48,362 @@ const profile = {
         "Evaluation metric design",
         "Semi-supervised learning",
         "Knowledge distillation",
-        "GANs",
-      ],
+        "GANs"
+      ]
     },
     {
-      name: "Medical Imaging",
-      items: [
+      "name": "Medical Imaging",
+      "items": [
         "3D Slicer",
         "ITK-SNAP",
         "SimpleITK",
         "nnUNet",
         "TotalSegmentator",
         "Vista3D",
-        "MedSAM",
-      ],
+        "MedSAM"
+      ]
     },
     {
-      name: "Infrastructure",
-      items: [
+      "name": "Infrastructure",
+      "items": [
         "AWS (AppStream, S3)",
         "Docker",
         "Git/GitHub",
         "SLURM on HPC clusters",
-        "Distributed training (DDP)",
-      ],
+        "Distributed training (DDP)"
+      ]
     },
     {
-      name: "Hardware/EDA",
-      items: [
+      "name": "Hardware/EDA",
+      "items": [
         "Altium Designer",
         "OrCAD PSpice",
         "Proteus Design Suite",
         "Code Vision",
         "Xilinx ISE/Vivado",
-        "ADS",
-      ],
+        "ADS"
+      ]
     },
     {
-      name: "IDEs & Tools",
-      items: ["PyCharm", "Jupyter", "VS Code", "Google Colab"],
+      "name": "IDEs & Tools",
+      "items": [
+        "PyCharm",
+        "Jupyter",
+        "VS Code",
+        "Google Colab"
+      ]
     },
     {
-      name: "Typesetting",
-      items: ["LaTeX", "Microsoft Office"],
+      "name": "Typesetting",
+      "items": [
+        "LaTeX",
+        "Microsoft Office"
+      ]
     },
     {
-      name: "OS",
-      items: ["Windows", "Linux"],
-    },
+      "name": "OS",
+      "items": [
+        "Windows",
+        "Linux"
+      ]
+    }
   ],
-  education: [
+  "education": [
     {
-      title: "University of Alberta - Edmonton, Alberta",
-      subtitle: "Ph.D. in Computing Science, GPA: 4.0/4.0",
-      date: "Sep. 2023 – Present",
-      bullets: [
+      "title": "University of Alberta - Edmonton, Alberta",
+      "subtitle": "Ph.D. in Computing Science, GPA: 4.0/4.0",
+      "date": "Sep. 2023 – Present",
+      "bullets": [
+        "Research focus: label-efficient intestinal-tract segmentation in CT, pseudo-label reliability, and clinician-facing imaging tools.",
         "Supervisors: Dr. J. Ross Mitchell and Dr. Randy Goebel",
-        "NSERC From Data To Decision (FD2D) Scholarship – CAD $30,000/year (2025–2027)",
-      ],
+        "NSERC From Data To Decision (FD2D) Scholarship – CAD $30,000/year (2025–2027)"
+      ]
     },
     {
-      title: "Iran University of Science and Technology - Tehran, Iran",
-      subtitle:
-        "M.Sc. in Electrical Engineering - Digital Electronic Systems, GPA: 18.31/20.0 (3.77/4.0)",
-      date: "Sep. 2019 – May 2022",
-      bullets: [
+      "title": "Iran University of Science and Technology - Tehran, Iran",
+      "subtitle": "M.Sc. in Electrical Engineering - Digital Electronic Systems, GPA: 18.31/20.0 (3.77/4.0)",
+      "date": "Sep. 2019 – May 2022",
+      "bullets": [
         "Thesis: Action Recognition in Still Images using Attention Mechanism",
-        "Supervisor: Dr. Sh. B. Shokouhi",
-      ],
+        "Supervisor: Dr. Sh. B. Shokouhi"
+      ]
     },
     {
-      title: "K. N. Toosi University of Technology - Tehran, Iran",
-      subtitle: "B.Sc. in Electrical Engineering – Electronics, GPA: 18.50/20.0 (3.80/4.0)",
-      date: "Sep. 2015 – Sep. 2019",
-      bullets: [
+      "title": "K. N. Toosi University of Technology - Tehran, Iran",
+      "subtitle": "B.Sc. in Electrical Engineering – Electronics, GPA: 18.50/20.0 (3.80/4.0)",
+      "date": "Sep. 2015 – Sep. 2019",
+      "bullets": [
         "Thesis: Design and Construction of Fuel Injection and Ignition System for Single Cylinder Internal Combustion Engine",
-        "Supervisor: Dr. Amir Mousavi Nia",
-      ],
-    },
+        "Supervisor: Dr. Amir Mousavi Nia"
+      ]
+    }
   ],
-  research: [
+  "research": [
     {
-      title: "Semi-Supervised Segmentation of Intestinal Tract on CT",
-      subtitle: "PhD Research",
-      date: "Sep. 2024 – Present",
-      bullets: [
-        "Designed a label-efficiency study on RAOS CT (176 train / 44 val / 67 held-out test) comparing a hard-GT nnU-Net baseline against a custom dual-loss trainer that adds MACCHIatO soft pseudo-labels, evaluating Dice on a single intestinal-tract class formed by merging colon, small bowel, and duodenum at 10/50/100% labeled data.",
-        "Diagnosed a ~1.0 Dice-pt regression in the custom training pipeline using controlled λ=0 ablations, decomposing it into two near-equal causes (per-sample vs. batch Dice; custom vs. stock spatial augmentation) and closing the gap to within noise of the stock baseline, thereby isolating the soft-label contribution from pipeline artifacts.",
-        "Implemented PCGrad gradient surgery to resolve the hard/soft objective conflict and instrumented per-update gradient-conflict measurement (rising 59%→86% as labeled data shrank); through controlled ablation, traced a rigorous negative result to systematic under-confidence in the pseudo-labels rather than to gradient conflict, redirecting the research toward source-reliability weighting.",
-        "Built a custom nnU-Net v2 preprocessing pipeline for overlapping multi-class soft labels with Blosc2 storage and a semi-supervised loader guaranteeing labeled/unlabeled batch composition.",
-        "Skills: PyTorch, nnU-Net v2, semi-supervised learning, multi-task gradient methods, ablation design, SLURM/HPC.",
-      ],
+      "title": "Bowel Segmentation and Report-Guided Localization on CT",
+      "subtitle": "PhD Research",
+      "date": "Sep. 2024 – Present",
+      "bullets": [
+        "Curated 1,868 CT enterography studies for bowel segmentation research and created patient-disjoint training, development, and test sets.",
+        "Used image similarity to screen for near-duplicate scans and reduce the risk of data leakage during model evaluation.",
+        "Used Merlin to extract image features from 1,680 training and development studies, comparing full scans with views that crop to, isolate, or remove the bowel.",
+        "Exploring whether location cues in radiology reports can help identify the specific bowel region described in each finding. The next step is to audit locally de-identified reports for usable spatial cues before evaluating 3D localization."
+      ]
     },
     {
-      title: "Cloud-Based Medical Image Annotation Platform",
-      subtitle: "PhD Research",
-      date: "Jan. 2024 – Nov. 2025",
-      bullets: [
+      "title": "Semi-Supervised Segmentation of the Intestinal Tract on CT",
+      "subtitle": "PhD Research",
+      "date": "Sep. 2024 – Present",
+      "bullets": [
+        "Tested whether pseudo-labels from pretrained segmentation models can make up for missing manual annotations: trained nnU-Net on the public RAOS CT dataset with 10%, 50%, and 100% of the manual labels, with and without pseudo-labels for the remaining scans, and compared results with paired statistical tests.",
+        "Found two implementation differences that made the custom training code about 1 Dice point worse than standard nnU-Net, and fixed them so that the comparison measured the effect of the pseudo-labels rather than code differences.",
+        "Measured how often the manual labels and the pseudo-labels pushed the model in opposite directions (59% of updates, rising to 86% as manual labels decreased) and tested a gradient-correction method (PCGrad); the results pointed to under-confident pseudo-labels as the main limitation, which motivated the FuseNet v2 project."
+      ]
+    },
+    {
+      "title": "Cloud-Based Medical Image Annotation Platform",
+      "subtitle": "PhD Research",
+      "date": "Jan. 2024 – Nov. 2025",
+      "bullets": [
         "Built and deployed a 3D Slicer-based annotation platform on AWS AppStream with S3-backed storage, user-assignment scripts, and synchronized local–cloud data flow; architected for multi-reviewer physician annotation and validated end-to-end on AppStream.",
         "Built a web interface that drove 3D Slicer's Python API to run Segment Editor operations — morphological expand/shrink, thresholding, and related edits — so reviewers could apply them in-browser instead of through the manual desktop tool.",
         "Built a metadata-curation pipeline (NIfTI headers and study-level JSON) to organize a CT enterography archive of 1,000+ studies, replacing a manual curation step.",
-        "Skills: AWS (AppStream, S3), 3D Slicer, Python API, NIfTI/DICOM, Python, cross-functional collaboration.",
-      ],
+        "Skills: AWS (AppStream, S3), 3D Slicer, Python API, NIfTI/DICOM, Python, cross-functional collaboration."
+      ]
     },
     {
-      title: "Foundation-Model Ensemble for Medical Image Pseudo-Labels",
-      subtitle: "PhD Research",
-      date: "2024 – Present",
-      bullets: [
-        "Ran inference with five pretrained foundation models (TotalSegmentator, Vista3D, SuPreM nnU-Net, SuPreM Swin-UNETR, SegVol) on 2,000 CT enterography scans and fused outputs via MACCHIatO soft-label consensus.",
-        "Found that the resulting soft pseudo-labels were neutral-to-harmful across all label fractions, evidence that consensus fusion does not overcome intrinsic label-quality limits; implemented a Bernoulli-variance uncertainty score to rank cases by difficulty for prioritized clinician review.",
-        "Skills: Foundation models, ensemble methods, uncertainty quantification, PyTorch, medical imaging.",
-      ],
+      "title": "Foundation-Model Ensemble for Medical Image Pseudo-Labels",
+      "subtitle": "PhD Research",
+      "date": "2024 – Present",
+      "bullets": [
+        "Ran inference with five pretrained segmentation models—TotalSegmentator, Vista3D, SuPreM nnU-Net, SuPreM Swin-UNETR, and SegVol—on 2,000 CT enterography scans; fused their outputs with MACCHIatO soft-label consensus.",
+        "Implemented a Bernoulli-variance uncertainty score to rank cases for prioritized clinician review.",
+        "Tools: PyTorch, ensemble inference, uncertainty quantification, medical imaging."
+      ]
     },
     {
-      title: "Medical Image Comparison Tool",
-      subtitle: "PhD Research",
-      date: "Winter 2026",
-      bullets: [
+      "title": "Medical Image Comparison Tool",
+      "subtitle": "PhD Research",
+      "date": "Winter 2026",
+      "bullets": [
         "Developed a cloud-based synchronized dual ITK-SNAP window system for blinded physician evaluation of human vs. AI segmentations across 4 brain lesion types.",
         "Implemented an automated case loading and configuration pipeline, eliminating manual setup and enabling physicians to evaluate segmentation quality without technical overhead.",
-        "Skills: ITK-SNAP, Python, cloud deployment, evaluation study design.",
-      ],
+        "Skills: ITK-SNAP, Python, cloud deployment, evaluation study design."
+      ]
     },
     {
-      title: "Computer Vision Lab, IUST",
-      subtitle: "Research Assistant",
-      date: "Sep. 2019 – May 2022",
-      bullets: [
-        "Deep learning for computer vision — image classification (Transformers, CNNs), object detection, segmentation, pose estimation, action and gait recognition, knowledge distillation, ensemble and self-supervised learning; medical image processing (breast-tumor classification in MRI).",
-      ],
+      "title": "Computer Vision Lab, IUST",
+      "subtitle": "Research Assistant",
+      "date": "Sep. 2019 – May 2022",
+      "bullets": [
+        "Deep learning for computer vision — image classification (Transformers, CNNs), object detection, segmentation, pose estimation, action and gait recognition, knowledge distillation, ensemble and self-supervised learning; medical image processing (breast-tumor classification in MRI)."
+      ]
     },
     {
-      title: "ICD Lab, KNTU",
-      subtitle: "Research Assistant",
-      date: "Jun. – Sep. 2019",
-      bullets: [
-        "Implemented an ECU simulator for fuel injection and ignition using AVR microcontrollers, and designed the accompanying circuit in Altium Designer to interface with a motor simulator.",
-      ],
-    },
+      "title": "ICD Lab, KNTU",
+      "subtitle": "Research Assistant",
+      "date": "Jun. – Sep. 2019",
+      "bullets": [
+        "Implemented an ECU simulator for fuel injection and ignition using AVR microcontrollers, and designed the accompanying circuit in Altium Designer to interface with a motor simulator."
+      ]
+    }
   ],
-  personalProjects: [
+  "personalProjects": [
     {
-      title: "Semantic Image Search Engine",
-      subtitle: "Personal Project",
-      date: "2025",
-      github: "https://github.com/hodaebrahimi/clip-image-search",
-      bullets: [
+      "title": "Semantic Image Search Engine",
+      "subtitle": "Personal Project",
+      "date": "2025",
+      "github": "https://github.com/hodaebrahimi/clip-image-search",
+      "bullets": [
         "Built a semantic image retrieval system using OpenAI's CLIP to support both text-to-image and image-to-image search, leveraging CLIP's joint vision–language embedding space.",
         "Implemented a FAISS IndexFlatIP vector index over L2-normalized embeddings for efficient cosine-similarity search across the indexed image set.",
-        "Wrapped the end-to-end pipeline (dataset download → batch embedding generation → index building → query) in a Gradio web UI with separate text and image query tabs.",
-      ],
+        "Wrapped the end-to-end pipeline (dataset download → batch embedding generation → index building → query) in a Gradio web UI with separate text and image query tabs."
+      ]
     },
     {
-      title: "Real-Time Object Detection & Tracking Pipeline",
-      subtitle: "Personal Project",
-      date: "2025",
-      github: "https://github.com/hodaebrahimi/realtime-detection-tracker",
-      bullets: [
+      "title": "Real-Time Object Detection & Tracking Pipeline",
+      "subtitle": "Personal Project",
+      "date": "2025",
+      "github": "https://github.com/hodaebrahimi/realtime-detection-tracker",
+      "bullets": [
         "Built a video analytics pipeline combining YOLOv8 detection with ByteTrack multi-object tracking (via the Supervision library), producing annotated frames with bounding boxes, track IDs, and an on-frame FPS overlay.",
         "Implemented CLI entry points for video-file processing and live webcam capture, plus a Gradio web UI for video upload with configurable model size (nano/small/medium) and detection confidence threshold.",
-        "Organized the codebase into separable modules (detector, tracker, annotator, pipeline, runner) with unit tests covering each stage; supports the COCO-80 class set.",
-      ],
-    },
+        "Organized the codebase into separable modules (detector, tracker, annotator, pipeline, runner) with unit tests covering each stage; supports the COCO-80 class set."
+      ]
+    }
   ],
-  academicProjects: [
+  "academicProjects": [
     {
-      title: "Action Recognition in Still Images using Attention Mechanism",
-      subtitle: "M.Sc. Thesis | Skills: PyTorch, OpenCV, NumPy",
-      date: "Sep. 2021 – May 2022",
-      bullets: [
+      "title": "Action Recognition in Still Images using Attention Mechanism",
+      "subtitle": "M.Sc. Thesis | Skills: PyTorch, OpenCV, NumPy",
+      "date": "Sep. 2021 – May 2022",
+      "bullets": [
         "Trained Vision Transformer (ViT) and ResNeXt50 models on the Stanford40 dataset, a benchmark dataset for action recognition tasks.",
         "Employed ensemble learning to combine ViT and ResNeXt50, leveraging global relations captured by multi-head attention in ViT and local features learned by CNNs in ResNeXt50.",
         "Incorporated attention mechanisms to enhance the models' capability to focus on relevant regions of the input images, improving action recognition accuracy.",
-        "Conducted comprehensive analysis and evaluation, achieving 94.98% mAP (~1 point above the CNN-only baseline).",
-      ],
+        "Conducted comprehensive analysis and evaluation, achieving 94.98% mAP (~1 point above the CNN-only baseline)."
+      ]
     },
     {
-      title: "Breast Tumor Classification on Duke Dataset Using Ensemble Learning",
-      subtitle: "Skills: PyTorch, OpenCV, NumPy",
-      date: "Mar. – May 2022",
-      bullets: [
+      "title": "Breast Tumor Classification on Duke Dataset Using Ensemble Learning",
+      "subtitle": "Skills: PyTorch, OpenCV, NumPy",
+      "date": "Mar. – May 2022",
+      "bullets": [
         "Trained CNNs with ImageNet pre-trained weights, enhanced models by adding CBAM modules to the last layer, and employed ensemble learning with four top models on the Duke breast cancer MRI dataset, achieving 92.43% accuracy.",
-        "Used dataset annotations to locate tumor-containing slices, reducing MRI dimensionality from 4D to 2D RGB images to leverage pretrained models and fit GPU memory constraints (Google Colab Tesla P100, 16GB).",
-      ],
+        "Used dataset annotations to locate tumor-containing slices, reducing MRI dimensionality from 4D to 2D RGB images to leverage pretrained models and fit GPU memory constraints (Google Colab Tesla P100, 16GB)."
+      ]
     },
     {
-      title:
-        "End-to-End 3D Human Pose Estimation in Still Images using a 2D-to-3D Lifting Model",
-      subtitle: "Skills: PyTorch",
-      date: "Fall 2023",
-      bullets: [
-        "Implemented a Transformer-based 2D pose estimator (TransPose) combined with a 2D-to-3D lifting MLP on the 3D Poses in the Wild dataset, identifying limitations of frozen backbone architecture for this challenging dataset.",
-      ],
+      "title": "End-to-End 3D Human Pose Estimation in Still Images using a 2D-to-3D Lifting Model",
+      "subtitle": "Skills: PyTorch",
+      "date": "Fall 2023",
+      "bullets": [
+        "Implemented a Transformer-based 2D pose estimator (TransPose) combined with a 2D-to-3D lifting MLP on the 3D Poses in the Wild dataset, identifying limitations of frozen backbone architecture for this challenging dataset."
+      ]
     },
     {
-      title:
-        "Applying End-to-End Edge-Enhancement GAN and Object Detector on Bosch Small Traffic Lights",
-      subtitle: "Skills: PyTorch",
-      date: "Fall 2020",
-      bullets: [
-        "Applied an object detection network combined with a super-resolution GAN for edge enhancement on the Bosch Small Traffic Lights dataset, aimed at improving accuracy and robustness of small traffic light detection.",
-      ],
+      "title": "Applying End-to-End Edge-Enhancement GAN and Object Detector on Bosch Small Traffic Lights",
+      "subtitle": "Skills: PyTorch",
+      "date": "Fall 2020",
+      "bullets": [
+        "Applied an object detection network combined with a super-resolution GAN for edge enhancement on the Bosch Small Traffic Lights dataset, aimed at improving accuracy and robustness of small traffic light detection."
+      ]
     },
     {
-      title: "Face Generation using GAN on CelebFaces Dataset",
-      subtitle: "Skills: PyTorch, OpenCV, NumPy",
-      date: "Fall 2020",
-      bullets: [],
+      "title": "Face Generation using GAN on CelebFaces Dataset",
+      "subtitle": "Skills: PyTorch, OpenCV, NumPy",
+      "date": "Fall 2020",
+      "bullets": []
     },
     {
-      title:
-        "Forecasting Geomagnetic Activity Indices (Kp, AE, Dst) using MLP and RBF Networks",
-      subtitle: "Skills: PyTorch, NumPy, Pandas",
-      date: "Fall 2020",
-      bullets: [],
+      "title": "Forecasting Geomagnetic Activity Indices (Kp, AE, Dst) using MLP and RBF Networks",
+      "subtitle": "Skills: PyTorch, NumPy, Pandas",
+      "date": "Fall 2020",
+      "bullets": []
     },
     {
-      title: "Design and Construction of Fuel Injection and Ignition System",
-      subtitle: "B.Sc. Thesis | Skills: C, Code Vision, Altium Designer",
-      date: "Mar. – Sep. 2019",
-      bullets: [
+      "title": "Design and Construction of Fuel Injection and Ignition System",
+      "subtitle": "B.Sc. Thesis | Skills: C, Code Vision, Altium Designer",
+      "date": "Mar. – Sep. 2019",
+      "bullets": [
         "Developed a control system using AVR microcontroller technology to regulate fuel injection and ignition timing in a single-cylinder internal combustion engine.",
         "Engineered signal processing algorithms to adjust air–fuel mixture for optimal engine performance and efficiency.",
-        "Implemented precise timing mechanisms to deliver ignition sparks at optimal intervals, ensuring smooth engine operation.",
-      ],
+        "Implemented precise timing mechanisms to deliver ignition sparks at optimal intervals, ensuring smooth engine operation."
+      ]
     },
     {
-      title: "Traffic Light Control System with AVR Micro-Controller",
-      subtitle: "Skills: C, Code Vision",
-      date: "Fall 2017",
-      bullets: [
-        "Developed a traffic light control system using an AVR micro-controller programmed in C within Code Vision. Implemented program logic to simulate traffic light operation at an intersection, including red/yellow/green signal phases and pedestrian crossing requests.",
-      ],
+      "title": "Traffic Light Control System with AVR Micro-Controller",
+      "subtitle": "Skills: C, Code Vision",
+      "date": "Fall 2017",
+      "bullets": [
+        "Developed a traffic light control system using an AVR micro-controller programmed in C within Code Vision. Implemented program logic to simulate traffic light operation at an intersection, including red/yellow/green signal phases and pedestrian crossing requests."
+      ]
     },
     {
-      title: "Implementation and Testing of AES Cipher Encryption Using FPGA",
-      subtitle: "Skills: VHDL, Xilinx Vivado",
-      date: "Winter 2018",
-      bullets: [
-        "Designed, implemented, and tested a hardware-accelerated AES cipher encryption algorithm using FPGA technology, leveraging dedicated hardware for cryptographic computations to enhance encryption performance and security.",
-      ],
+      "title": "Implementation and Testing of AES Cipher Encryption Using FPGA",
+      "subtitle": "Skills: VHDL, Xilinx Vivado",
+      "date": "Winter 2018",
+      "bullets": [
+        "Designed, implemented, and tested a hardware-accelerated AES cipher encryption algorithm using FPGA technology, leveraging dedicated hardware for cryptographic computations to enhance encryption performance and security."
+      ]
     },
     {
-      title: "FPGA-based Keyboard Input and Graphical LCD Display System",
-      subtitle: "Skills: VHDL, Xilinx Vivado, Graphical LCD",
-      date: "Winter 2018",
-      bullets: [
-        "Developed a custom input and display system using an FPGA board, facilitating keyboard input and real-time display on a graphical LCD; demonstrated proficiency in FPGA programming, digital design, and hardware interfacing for embedded systems.",
-      ],
-    },
+      "title": "FPGA-based Keyboard Input and Graphical LCD Display System",
+      "subtitle": "Skills: VHDL, Xilinx Vivado, Graphical LCD",
+      "date": "Winter 2018",
+      "bullets": [
+        "Developed a custom input and display system using an FPGA board, facilitating keyboard input and real-time display on a graphical LCD; demonstrated proficiency in FPGA programming, digital design, and hardware interfacing for embedded systems."
+      ]
+    }
   ],
-  teaching: [
+  "teaching": [
     {
-      title: "Introduction to Foundations of Computation I – CMPUT 174",
-      subtitle: "Teaching Assistant",
-      date: "Sep. – Dec. 2023, 2024",
-      detail: "Conducted lab instruction, supported student inquiries, and graded assignments",
-      contact: { name: "Sadaf Ahmed", href: "https://apps.ualberta.ca/directory/person/sadaf" },
+      "title": "Introduction to Foundations of Computation I – CMPUT 174",
+      "subtitle": "Teaching Assistant",
+      "date": "Sep. – Dec. 2023, 2024",
+      "detail": "Conducted lab instruction, supported student inquiries, and graded assignments",
+      "contact": {
+        "name": "Sadaf Ahmed",
+        "href": "https://apps.ualberta.ca/directory/person/sadaf"
+      }
     },
     {
-      title: "Introduction to Computing – CMPUT 101",
-      subtitle: "Teaching Assistant",
-      date: "Jan. – Apr. 2024, 2025",
-      detail:
-        "Conducted lab instruction, supported student inquiries, graded assignments, and supervised exams",
-      contact: { name: "Mark Polak", href: "https://ca.linkedin.com/in/mark-polak-phd" },
-    },
+      "title": "Introduction to Computing – CMPUT 101",
+      "subtitle": "Teaching Assistant",
+      "date": "Jan. – Apr. 2024, 2025",
+      "detail": "Conducted lab instruction, supported student inquiries, graded assignments, and supervised exams",
+      "contact": {
+        "name": "Mark Polak",
+        "href": "https://ca.linkedin.com/in/mark-polak-phd"
+      }
+    }
   ],
-  industry: [
+  "industry": [
     {
-      title: "Alberta Machine Intelligence Institute (Amii)",
-      subtitle: "Work-Integrated Learning, Level Up Program",
-      date: "May – Jun. 2026",
-      bullets: [
-        "Supported an Amii scientist across Level Up startup coaching engagements: researched AI/ML approaches to each company's problem, contributed ideas during sessions, and co-produced the written recommendation reports delivered to the startups.",
-      ],
+      "title": "Alberta Machine Intelligence Institute (Amii)",
+      "subtitle": "Work-Integrated Learning, Level Up Program",
+      "date": "May – Jun. 2026",
+      "bullets": [
+        "Supported an Amii scientist across Level Up startup coaching engagements: researched AI/ML approaches to each company's problem, contributed ideas during sessions, and co-produced the written recommendation reports delivered to the startups."
+      ]
     },
     {
-      title: "Electronic Research & Production Co. TAKTA",
-      subtitle: "R&D Intern",
-      date: "Jun. – Aug. 2018",
-      bullets: [
-        "FPGA programming for receiver controllers and surface-mount device (SMD) soldering; hands-on hardware development and assembly.",
-      ],
-    },
+      "title": "Electronic Research & Production Co. TAKTA",
+      "subtitle": "R&D Intern",
+      "date": "Jun. – Aug. 2018",
+      "bullets": [
+        "FPGA programming for receiver controllers and surface-mount device (SMD) soldering; hands-on hardware development and assembly."
+      ]
+    }
   ],
-  publications: [
-    'H. Ebrahimi, et al. "Topological Agreement as a Reliability Signal for Semi-Supervised Segmentation of Intestinal Tract." In preparation (target: MICCAI 2027).',
+  "publications": [
+    "H. Ebrahimi, et al. “Evaluating Pseudo-Labels for Label-Efficient Bowel Segmentation in CT.” Manuscript in preparation; planned submission to MICCAI 2027."
   ],
-  awards: [
+  "awards": [
     "Awarded NSERC From Data To Decision (FD2D) Scholarship providing two years of full funding at CAD $30,000/year (Fall 2025 – Spring 2027).",
     "Ranked 4th among graduating Electrical Engineering–Electronics students at K. N. Toosi University of Technology and selected as an Exceptionally Talented Student (2018).",
     "Received a Distinguished Student Commendation from the President of K. N. Toosi University of Technology for academic achievement.",
     "Qualified for admission to the master's program in Digital Electronic Systems at IUST without participating in the Iranian Universities Entrance Exam, owing to high undergraduate GPA.",
-    "Awarded national graduate and undergraduate full scholarships.",
+    "Awarded national graduate and undergraduate full scholarships."
   ],
-  certificates: [
+  "certificates": [
     "AVR Micro-Controller Programming — IEEE Student Branch, K. N. Toosi University of Technology (Feb. 2018).",
-    "MATLAB — Tehran Institute of Technology (Aug. 2016).",
+    "MATLAB — Tehran Institute of Technology (Aug. 2016)."
   ],
-  courses: {
-    graduate: [
+  "courses": {
+    "graduate": [
       "Machine Learning: 19.0/20.0",
       "Machine Vision: 19.5/20.0",
       "Advanced Micro-Processor: 18.8/20.0",
       "Advanced Computer Architecture: 18.5/20.0",
-      "Earth Observation (U of A): 4.0/4.0",
+      "Earth Observation (U of A): 4.0/4.0"
     ],
-    undergraduate: [
+    "undergraduate": [
       "Engineering Mathematics: 19.25/20.0",
       "Engineering Probability: 19.7/20.0",
       "Digital Systems Design: 19.5/20.0",
       "Digital Signal Processing: 17.3/20.0",
       "Signals and Systems: 19.5/20.0",
       "Digital Systems Lab I: 20.0/20.0",
-      "Digital Systems II: 20.0/20.0",
-    ],
+      "Digital Systems II: 20.0/20.0"
+    ]
   },
-  languages: [
+  "languages": [
     {
-      title: "English",
-      subtitle: "Full professional proficiency",
-      date: "Nov. 2022",
-      detail: "TOEFL iBT: Total = 112, Reading = 29, Listening = 29, Speaking = 27, Writing = 27.",
+      "title": "English",
+      "subtitle": "Full professional proficiency",
+      "date": "Nov. 2022",
+      "detail": "TOEFL iBT: Total = 112, Reading = 29, Listening = 29, Speaking = 27, Writing = 27."
     },
     {
-      title: "German",
-      subtitle: "Intermediate (B1)",
-    },
+      "title": "German",
+      "subtitle": "Elementary"
+    }
   ],
-  additional: [
-    "Work Authorization: Eligible to work in Canada (full-time, no restrictions) until May 30, 2027.",
+  "additional": [
+    "Work Authorization: Eligible to work in Canada (full-time, no restrictions) until May 30, 2027."
   ],
-  researchInterests: [
+  "researchInterests": [
     "Medical Image Analysis",
     "Deep Learning for Healthcare",
     "Uncertainty Quantification",
@@ -372,20 +411,31 @@ const profile = {
     "Human-in-the-Loop Systems",
     "Foundation Models",
     "Image Segmentation",
-    "Generative Models",
+    "Generative Models"
   ],
-  contactText:
-    "Open to research collaborations, internships, and AI-for-healthcare opportunities.",
-  contacts: [
-    { label: "Email", href: "mailto:hodaebrahimi75@gmail.com" },
-    { label: "Phone", href: "tel:+17807162521" },
-    { label: "Lab Website", href: "https://sites.ualberta.ca/~jmitche2/" },
+  "contactText": "Interested in ML engineering roles, computer vision opportunities, and research collaborations.",
+  "contacts": [
     {
-      label: "LinkedIn",
-      href: "https://www.linkedin.com/in/hoda-ebrahimi-88a49a239/",
+      "label": "UAlberta Email",
+      "href": "mailto:hoda2@ualberta.ca"
     },
-    { label: "GitHub", href: "https://github.com/hodaebrahimi" },
-  ],
+    {
+      "label": "Personal Email",
+      "href": "mailto:hodaebrahimi75@gmail.com"
+    },
+    {
+      "label": "Lab Website",
+      "href": "https://sites.ualberta.ca/~jmitche2/"
+    },
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/hoda-ebrahimi-88a49a239/"
+    },
+    {
+      "label": "GitHub",
+      "href": "https://github.com/hodaebrahimi"
+    }
+  ]
 };
 
 const setText = (id, value) => {
@@ -434,7 +484,7 @@ setText("hero-name", profile.name);
 setText("about-text", profile.about);
 setText("contact-text", profile.contactText);
 
-document.title = profile.name;
+document.title = `${profile.name} | Applied ML & Computer Vision`;
 document.getElementById("year").textContent = new Date().getFullYear();
 
 // Skills
@@ -536,3 +586,6 @@ profile.contacts.forEach((item) => {
   }
   contactsNode.appendChild(anchor);
 });
+
+// Use the browser print dialog to save the complete portfolio as a PDF.
+document.getElementById("print-cv").addEventListener("click", () => window.print());

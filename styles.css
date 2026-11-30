@@ -315,3 +315,39 @@ h2 {
     grid-template-columns: 1fr;
   }
 }
+
+/* Overview and accessible navigation */
+.eyebrow { color: var(--muted); font-size: .9rem; margin: 0 0 8px; }
+.role-heading { border: 0; padding: 0; line-height: 1.3; }
+.highlights { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 24px 0; }
+.highlights a { padding: 14px; border: 1px solid var(--border); border-radius: 8px; text-decoration: none; background: #f6f8fa; }
+.highlights strong, .highlights span { display: block; }
+.highlights strong { font-size: .95rem; }
+.highlights span { color: var(--muted); font-size: .83rem; margin-top: 6px; }
+.intro-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
+button { font: inherit; color: var(--link); background: white; border: 1px solid var(--border); border-radius: 6px; padding: 8px 12px; cursor: pointer; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
+.skip-link { position: absolute; left: 12px; top: -100px; padding: 10px; background: white; z-index: 2; }
+.skip-link:focus { top: 12px; }
+.sidebar { max-height: calc(100vh - 60px); overflow-y: auto; }
+@media (max-width: 720px) {
+  .sidebar { max-height: none; overflow: visible; }
+  .side-nav { flex-direction: row; flex-wrap: wrap; gap: 8px 18px; }
+  .highlights { grid-template-columns: 1fr; }
+  .layout { padding-top: 24px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media print {
+  @page { margin: 16mm; }
+  body { font-size: 10pt; color: black; }
+  .layout { display: block; max-width: none; padding: 0; }
+  .sidebar { position: static; max-height: none; overflow: visible; display: block; }
+  .avatar, .side-nav, .side-footer, .side-tagline, .skip-link, .intro-actions, .highlights { display: none; }
+  .side-links { flex-direction: row; flex-wrap: wrap; gap: 12px; }
+  .side-link { border: 0; padding: 0; background: none; }
+  .side-link[href^="mailto:"]::after { content: " (" attr(href) ")"; }
+  h2 { margin-top: 22px; }
+  h2, h3 { break-after: avoid; }
+  .timeline-item, .work-card { break-inside: avoid; }
+  a { color: black; text-decoration: none; }
+}

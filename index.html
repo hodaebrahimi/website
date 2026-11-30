@@ -3,17 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Hoda Ebrahimi</title>
+    <title>Hoda Ebrahimi | Applied ML &amp; Computer Vision</title>
     <meta
       name="description"
-      content="Personal website introducing Hoda's background, experience, and selected work."
+      content="Hoda Ebrahimi: applied machine learning, computer vision, PhD research, cloud imaging tools, projects, education, and experience."
     />
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
     <meta http-equiv="Pragma" content="no-cache" />
     <meta http-equiv="Expires" content="0" />
-    <link rel="stylesheet" href="styles.css?v=5" />
+    <link rel="stylesheet" href="styles.css?v=6" />
   </head>
   <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
     <div class="layout" id="top">
       <aside class="sidebar">
         <img class="avatar" src="profile.jpg" alt="Portrait of Hoda Ebrahimi" width="150" height="150" />
@@ -31,16 +32,25 @@
           <a href="#projects">Projects</a>
           <a href="#teaching">Teaching</a>
           <a href="#industry">Work</a>
+          <a href="#publications">Manuscripts</a>
           <a href="#awards">Awards</a>
+          <a href="#background">Courses &amp; Background</a>
         </nav>
 
         <p class="side-footer"><span id="year"></span> Hoda Ebrahimi</p>
       </aside>
 
-      <main class="content">
+      <main class="content" id="main-content">
         <section id="about">
-          <h1 class="role-heading" id="hero-role">Ph.D. Student in Computing Science</h1>
+          <p class="eyebrow">PhD student · University of Alberta</p>
+          <h2 class="role-heading" id="hero-role">Applied Machine Learning &amp; Computer Vision</h2>
           <p id="about-text"></p>
+          <div class="highlights" aria-label="Selected work at a glance">
+            <a href="#research"><strong>FuseNet v2</strong><span>Label-efficient abdominal CT segmentation</span></a>
+            <a href="#research"><strong>Data quality &amp; fusion</strong><span>Ongoing segmentation research</span></a>
+            <a href="#research"><strong>AWS imaging tools</strong><span>Annotation and clinician review</span></a>
+          </div>
+          <div class="intro-actions"><a href="#projects">Explore projects</a><button type="button" id="print-cv">Print / save full profile as PDF</button></div>
         </section>
 
         <section id="skills">
@@ -80,9 +90,14 @@
           <h2>Honors & Awards</h2>
           <ul id="awards-list"></ul>
 
-          <h2>Publications & Manuscripts</h2>
-          <ul id="publications-list"></ul>
+        </section>
 
+        <section id="publications">
+          <h2>Manuscripts</h2>
+          <ul id="publications-list"></ul>
+        </section>
+
+        <section id="background">
           <h2>Certificates</h2>
           <ul id="certificates-list"></ul>
 
@@ -92,12 +107,13 @@
           <h2>Languages</h2>
           <ul id="languages-list"></ul>
 
-          <h2>Additional</h2>
+          <h2>Additional Information</h2>
           <ul id="additional-list"></ul>
         </section>
       </main>
     </div>
 
-    <script src="script.js?v=5"></script>
+    <noscript><p>This portfolio requires JavaScript to display the full CV content.</p></noscript>
+    <script src="script.js?v=7"></script>
   </body>
 </html>

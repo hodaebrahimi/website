@@ -1,3 +1,12 @@
 *.pdf
 *.tex
 run.txt
+
+# Private CV build files and personal photos (keep out of the public repo)
+.CV_*.build.log
+.cv-build-state.json
+.cv-build.lock
+.cv-watcher.log
+.cv-build-*/
+build_cvs.py
+*.jpeg
