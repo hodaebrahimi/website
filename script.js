@@ -163,9 +163,9 @@ const profile = {
       "subtitle": "PhD Research",
       "date": "Jan. 2024 – Nov. 2025",
       "bullets": [
-        "Built and deployed a 3D Slicer-based annotation platform on AWS AppStream with S3-backed storage, user-assignment scripts, and synchronized local–cloud data flow; architected for multi-reviewer physician annotation and validated end-to-end on AppStream.",
-        "Built a web interface that drove 3D Slicer's Python API to run Segment Editor operations — morphological expand/shrink, thresholding, and related edits — so reviewers could apply them in-browser instead of through the manual desktop tool.",
-        "Built a metadata-curation pipeline (NIfTI headers and study-level JSON) to organize a CT enterography archive of 1,000+ studies, replacing a manual curation step.",
+        "Built and deployed a 3D Slicer annotation platform on AWS AppStream with S3 storage, user-assignment scripts, and synchronized local–cloud data flow, designed for multi-reviewer physician annotation and validated end to end.",
+        "Built a web interface using the 3D Slicer Python API for thresholding and morphological editing, enabling reviewers to edit segmentations in a browser.",
+        "Built a metadata-curation pipeline using NIfTI headers and study-level JSON to organize 1,000+ CT enterography studies, replacing a manual curation step.",
         "Skills: AWS (AppStream, S3), 3D Slicer, Python API, NIfTI/DICOM, Python, cross-functional collaboration."
       ]
     },
